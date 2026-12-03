@@ -1,68 +1,43 @@
-
-<h1 align="center">Dmitrii Rychkov</h1>
-
-<h3 align="center">
-QA Engineer | Application Security | Automation
-</h3>
-
 <p align="center">
-  Quality. Security. Automation.
-</p>
-
----
-
-## About Me
-
-QA Engineer with 4 years of experience in software testing, currently transitioning into Application Security.
-
-- Software and API testing
-- Test automation with Playwright and TypeScript
-- Linux and Docker
-- Microservices architecture
-- Currently learning Application Security and Secure SDLC
-
----
-
-## Technical Stack
-
-### QA & Automation
-
-![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white)
-![Cypress](https://img.shields.io/badge/Cypress-17202C?style=for-the-badge&logo=cypress&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![JMeter](https://img.shields.io/badge/JMeter-D22128?style=for-the-badge&logo=apachejmeter&logoColor=white)
-
-### Development & Infrastructure
-
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-
-### Application Security — Currently Learning
-
-![OWASP](https://img.shields.io/badge/OWASP-000000?style=for-the-badge&logo=owasp&logoColor=white)
-![API Security](https://img.shields.io/badge/API_Security-00A878?style=for-the-badge)
-![SAST](https://img.shields.io/badge/SAST-00A878?style=for-the-badge)
-![DAST](https://img.shields.io/badge/DAST-00A878?style=for-the-badge)
-![SCA](https://img.shields.io/badge/SCA-00A878?style=for-the-badge)
-
----
-
-## GitHub Statistics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=dmitriirychkov&show_icons=true&theme=dark&hide_border=true" />
+  <img src="./banner.svg" alt="Dmitrii Rychkov — QA Engineering / Application Security" width="100%" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dmitriirychkov&layout=compact&theme=dark&hide_border=true" />
+  <a href="https://www.linkedin.com/in/dmitriirychkov/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-18262C?style=for-the-badge&amp;labelColor=101820&amp;logo=linkedin&amp;logoColor=69EFB5" /></a>
+  <a href="https://github.com/dmitriirychkov?tab=repositories"><img alt="Repositories" src="https://img.shields.io/badge/GitHub-Projects-18262C?style=for-the-badge&amp;labelColor=101820&amp;logo=github&amp;logoColor=69EFB5" /></a>
 </p>
+
+## `01` / About
+
+QA Engineer with 4 years of experience in software testing, including REST APIs, microservices, Linux environments and test automation with Playwright and TypeScript.
+
+Currently developing my skills in **Application Security**, with a focus on API security and secure software development.
+
+## `02` / Engineering stack
+
+**Testing & automation**
+
+![Playwright](https://img.shields.io/badge/Playwright-18262C?style=for-the-badge&logo=playwright&logoColor=69EFB5) ![Cypress](https://img.shields.io/badge/Cypress-18262C?style=for-the-badge&logo=cypress&logoColor=69EFB5) ![Postman](https://img.shields.io/badge/Postman-18262C?style=for-the-badge&logo=postman&logoColor=69EFB5) ![JMeter](https://img.shields.io/badge/JMeter-18262C?style=for-the-badge&logo=apachejmeter&logoColor=69EFB5) ![Allure](https://img.shields.io/badge/Allure-18262C?style=for-the-badge&logoColor=69EFB5)
+
+**Development & infrastructure**
+
+![Linux](https://img.shields.io/badge/Linux-18262C?style=for-the-badge&logo=linux&logoColor=69EFB5) ![Docker](https://img.shields.io/badge/Docker-18262C?style=for-the-badge&logo=docker&logoColor=69EFB5) ![JavaScript](https://img.shields.io/badge/JavaScript-18262C?style=for-the-badge&logo=javascript&logoColor=69EFB5) ![TypeScript](https://img.shields.io/badge/TypeScript-18262C?style=for-the-badge&logo=typescript&logoColor=69EFB5) ![Git](https://img.shields.io/badge/Git-18262C?style=for-the-badge&logo=git&logoColor=69EFB5)
+
+## `03` / Application Security — learning focus
+
+![OWASP](https://img.shields.io/badge/OWASP-21483D?style=flat-square&logo=owasp&logoColor=69EFB5) ![API Security](https://img.shields.io/badge/API%20Security-21483D?style=flat-square&logoColor=69EFB5) ![Secure SDLC](https://img.shields.io/badge/Secure%20SDLC-21483D?style=flat-square&logoColor=69EFB5) ![SAST](https://img.shields.io/badge/SAST-21483D?style=flat-square) ![DAST](https://img.shields.io/badge/DAST-21483D?style=flat-square) ![SCA](https://img.shields.io/badge/SCA-21483D?style=flat-square)
+
+## `04` / Selected repositories
+
+| Repository | Focus |
+| :--- | :--- |
+| [jwt](https://github.com/dmitriirychkov/jwt) | JSON Web Tokens and token handling |
+| [autotests](https://github.com/dmitriirychkov/autotests) | Test automation |
+| [Gatling](https://github.com/dmitriirychkov/Gatling) | Performance testing |
+| [cypress](https://github.com/dmitriirychkov/cypress) | End-to-end testing |
 
 ---
 
-<p align="center">
-  <i>Security is a process, not a feature.</i>
-</p>
+<p align="center"><sub>QUALITY BY DESIGN &nbsp; / &nbsp; SECURITY BY DESIGN</sub></p>
+
 
