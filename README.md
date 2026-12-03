@@ -40,4 +40,11 @@ Currently developing my skills in **Application Security**, with a focus on API 
 
 <p align="center"><sub>QUALITY BY DESIGN &nbsp; / &nbsp; SECURITY BY DESIGN</sub></p>
 
+## ✍️ Random Dev Quote
 
+<!-- QUOTE:START -->
+<!-- QUOTE:STATE 0 2026-12-03 -->
+> *A passing test is evidence, not a guarantee.*
+>
+> <sub>Application Security · Engineering mindset</sub>
+<!-- QUOTE:END -->
