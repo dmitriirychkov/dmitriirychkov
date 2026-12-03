@@ -73,18 +73,22 @@ random.Random(674).shuffle(rest)
 deck = [QUOTES[0], *rest]
 assert len(deck) == len(set(deck)) == 60
 
-readme = Path(__file__).resolve().parents[1] / 'README.md'
-source = readme.read_text(encoding='utf-8')
-today = sys.argv[1] if len(sys.argv) > 1 else datetime.now(timezone.utc).date().isoformat()
-pattern = r'<!-- QUOTE:START -->\n<!-- QUOTE:STATE (\d+) (\d{4}-\d{2}-\d{2}) -->\n.*?\n<!-- QUOTE:END -->'
-match = re.search(pattern, source, flags=re.DOTALL)
-if not match:
-    raise SystemExit('Quote markers are missing.')
-index, previous_date = int(match.group(1)), match.group(2)
-if previous_date == today:
-    print('Already updated today.')
-    raise SystemExit(0)
-index = (index + 1) % len(deck)
-replacement = f'<!-- QUOTE:START -->\n<!-- QUOTE:STATE {index} {today} -->\n<h3 align="center">❝ {deck[index]} ❞</h3>\n<!-- QUOTE:END -->'
-readme.write_text(source[:match.start()] + replacement + source[match.end():], encoding='utf-8')
+from xml.sax.saxutils import escape
+import textwrap
 
+quote_file = Path(__file__).resolve().parents[1] / 'panels' / 'quote.svg'
+def render(index, date):
+    quote = deck[index]
+    lines = textwrap.wrap(quote, width=58)
+    height = 126 + 36 * len(lines)
+    body = ''.join(f'<text x="56" y="{112 + i*36}" font-family="DejaVu Sans, Arial, sans-serif" font-size="27" font-style="italic" fill="#69efb5">{escape(line)}</text>' for i, line in enumerate(lines))
+    return f'<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="{height}" viewBox="0 0 1000 {height}" role="img"><title>{escape(quote)}</title><!-- QUOTE:STATE {index} {date} --><rect x="1" y="1" width="998" height="{height-2}" rx="14" fill="#101820" stroke="#243b3d" stroke-width="2"/><rect x="28" y="24" width="5" height="34" rx="2.5" fill="#69efb5"/><text x="48" y="50" font-family="DejaVu Sans, Arial, sans-serif" font-size="23" font-weight="700" fill="#69efb5">05</text><text x="102" y="51" font-family="DejaVu Sans, Arial, sans-serif" font-size="29" font-weight="700" fill="#69efb5">Random Dev Quote</text><path d="M28 73H972" stroke="#243b3d" stroke-width="2"/><rect x="30" y="91" width="5" height="{len(lines)*36}" rx="2.5" fill="#69efb5"/>{body}</svg>'
+
+if __name__ == '__main__':
+    today = sys.argv[1] if len(sys.argv) > 1 else datetime.now(timezone.utc).date().isoformat()
+    state = re.search(r'<!-- QUOTE:STATE (\d+) (\d{4}-\d{2}-\d{2}) -->', quote_file.read_text(encoding='utf-8'))
+    if not state:
+        raise SystemExit('Quote state missing.')
+    index, previous = int(state.group(1)), state.group(2)
+    if previous != today:
+        quote_file.write_text(render((index + 1) % len(deck), today), encoding='utf-8')
