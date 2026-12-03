@@ -36,15 +36,9 @@ Currently developing my skills in **Application Security**, with a focus on API 
 | [Gatling](https://github.com/dmitriirychkov/Gatling) | Performance testing |
 | [cypress](https://github.com/dmitriirychkov/cypress) | End-to-end testing |
 
----
-
-<p align="center"><sub>QUALITY BY DESIGN &nbsp; / &nbsp; SECURITY BY DESIGN</sub></p>
-
-## ✍️ Random Dev Quote
+## `05` / ✍️ Random Dev Quote
 
 <!-- QUOTE:START -->
 <!-- QUOTE:STATE 0 2026-12-03 -->
-> *A passing test is evidence, not a guarantee.*
->
-> <sub>Application Security · Engineering mindset</sub>
+<h3 align="center">❝ A passing test is evidence, not a guarantee. ❞</h3>
 <!-- QUOTE:END -->
