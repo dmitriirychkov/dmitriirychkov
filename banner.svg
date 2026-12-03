@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="280" viewBox="0 0 1000 280" role="img" aria-labelledby="title desc">
+<title id="title">Dmitrii Rychkov — QA Engineering / Application Security</title><desc id="desc">Graphite and emerald terminal-inspired profile banner.</desc>
+<defs>
+<linearGradient id="bg" x2="1" y2="1"><stop stop-color="#101b21"/><stop offset="1" stop-color="#090e13"/></linearGradient>
+<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#23343c" stroke-width="0.7"/></pattern>
+<linearGradient id="accent"><stop stop-color="#69efb5"/><stop offset="1" stop-color="#25836d"/></linearGradient>
+</defs>
+<rect x="1" y="1" width="998" height="278" rx="17" fill="url(#bg)" stroke="#34474c" stroke-width="2"/>
+<rect x="2" y="2" width="996" height="276" rx="16" fill="url(#grid)" opacity=".55"/>
+<path d="M1 43H999M1 239H999" stroke="#304147"/>
+<circle cx="25" cy="22" r="4" fill="#69efb5"/><circle cx="40" cy="22" r="4" fill="#41545d"/><circle cx="55" cy="22" r="4" fill="#41545d"/>
+<g font-family="monospace" font-size="12" fill="#91a6ac"><text x="78" y="26">~/dmitriirychkov/profile</text><text x="971" y="26" text-anchor="end">ENGINEERING / 01</text></g>
+<g fill="none" stroke="#3e826f" opacity=".8" stroke-width="1.5"><path d="M748 44V70L784 106H840M999 88H958L927 119H893M999 198H962L935 171H900M718 239V218L755 181H793"/><circle cx="840" cy="106" r="3"/><circle cx="893" cy="119" r="3"/><circle cx="900" cy="171" r="3"/><circle cx="793" cy="181" r="3"/></g>
+<g transform="translate(852 142)"><circle r="72" fill="#101e23" stroke="#304b49" stroke-dasharray="3 7"/><circle r="57" fill="#102329" stroke="#407c6e"/><path d="M-30 37V-39H8Q35-39 35-16Q35 7 8 7H-11L37 37H16L-13 13V37Z M-13-24V-7H8Q18-7 18-16Q18-24 8-24Z" fill="url(#accent)" fill-rule="evenodd"/></g>
+<g font-family="monospace"><text x="42" y="83" font-size="13" font-weight="bold" letter-spacing="3" fill="#69efb5">&gt; ENGINEER PROFILE</text><text x="40" y="137" font-size="45" font-weight="bold" fill="#f0f5f5" letter-spacing="-1.6">DMITRII RYCHKOV</text><text x="42" y="172" font-size="20" fill="#69efb5">QA ENGINEERING / APPLICATION SECURITY</text><text x="42" y="207" font-size="13" fill="#a1b4ba">TEST. UNDERSTAND. SECURE.</text><text x="42" y="260" font-size="11" fill="#a1b4ba">SOFTWARE QUALITY  /  API  /  AUTOMATION  /  LINUX</text><text x="958" y="260" text-anchor="end" font-size="11" fill="#69efb5">&lt;/&gt;</text></g>
+</svg>
