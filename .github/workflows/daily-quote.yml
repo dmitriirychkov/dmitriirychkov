@@ -25,3 +25,4 @@ jobs:
           git add README.md
           git commit -m 'chore: rotate daily engineering quote'
           git push
+
