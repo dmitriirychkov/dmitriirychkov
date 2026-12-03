@@ -85,5 +85,6 @@ if previous_date == today:
     print('Already updated today.')
     raise SystemExit(0)
 index = (index + 1) % len(deck)
-replacement = f'<!-- QUOTE:START -->\n<!-- QUOTE:STATE {index} {today} -->\n> *{deck[index]}*\n>\n> <sub>Application Security · Engineering mindset</sub>\n<!-- QUOTE:END -->'
+replacement = f'<!-- QUOTE:START -->\n<!-- QUOTE:STATE {index} {today} -->\n<h3 align="center">❝ {deck[index]} ❞</h3>\n<!-- QUOTE:END -->'
 readme.write_text(source[:match.start()] + replacement + source[match.end():], encoding='utf-8')
+
