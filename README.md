@@ -16,4 +16,6 @@
 
 <p align="center"><a href="https://github.com/dmitriirychkov/jwt">jwt</a> &nbsp;·&nbsp; <a href="https://github.com/dmitriirychkov/autotests">autotests</a> &nbsp;·&nbsp; <a href="https://github.com/dmitriirychkov/Gatling">Gatling</a> &nbsp;·&nbsp; <a href="https://github.com/dmitriirychkov/cypress">cypress</a></p>
 
+<p><img src="./panels/stats.svg" width="100%" alt="GitHub contribution statistics: total contributions, current streak and longest streak." /></p>
+
 <p><img src="./panels/quote.svg" width="100%" alt="Random daily engineering quote" /></p>
