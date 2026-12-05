@@ -77,12 +77,14 @@ from xml.sax.saxutils import escape
 import textwrap
 
 quote_file = Path(__file__).resolve().parents[1] / 'panels' / 'quote.svg'
+TERMINAL_BG = '<defs><linearGradient id="terminal-fade" gradientUnits="userSpaceOnUse" x1="740" y1="0" x2="985" y2="0"><stop stop-color="#69efb5" stop-opacity=".06"/><stop offset=".40" stop-color="#69efb5" stop-opacity=".24"/><stop offset="1" stop-color="#69efb5" stop-opacity=".42"/></linearGradient><clipPath id="terminal-clip"><rect x="740" y="78" width="245" height="73" rx="3"/></clipPath></defs><g clip-path="url(#terminal-clip)" font-family="DejaVu Sans Mono, monospace" font-size="10" fill="url(#terminal-fade)"><text x="740" y="87">CONTAINER ID   IMAGE       STATUS</text><text x="740" y="99">a1b2c3d4e5f6   postgres:16 Up 3 hours</text><text x="740" y="111">b7c8d9e0f1a2   redis:7     Up 3 hours</text><text x="740" y="123">c2d3e4f5a6b7   nginx      Up 3 hours</text><text x="740" y="135">127.0.0.1:8080-&gt;80/tcp</text><text x="740" y="147">127.0.0.1:5432-&gt;5432/tcp</text></g>'
+
 def render(index, date):
     quote = deck[index]
-    lines = textwrap.wrap(quote, width=58)
+    lines = textwrap.wrap(quote, width=46)
     height = 126 + 36 * len(lines)
     body = ''.join(f'<text x="56" y="{112 + i*36}" font-family="DejaVu Sans, Arial, sans-serif" font-size="27" font-style="italic" fill="#69efb5">{escape(line)}</text>' for i, line in enumerate(lines))
-    return f'<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="{height}" viewBox="0 0 1000 {height}" role="img"><title>{escape(quote)}</title><!-- QUOTE:STATE {index} {date} --><rect x="1" y="1" width="998" height="{height-2}" rx="14" fill="#101820" stroke="#243b3d" stroke-width="2"/><rect x="28" y="24" width="5" height="34" rx="2.5" fill="#69efb5"/><text x="48" y="50" font-family="DejaVu Sans, Arial, sans-serif" font-size="23" font-weight="700" fill="#69efb5">05</text><text x="102" y="51" font-family="DejaVu Sans, Arial, sans-serif" font-size="29" font-weight="700" fill="#69efb5">Random Dev Quote</text><path d="M28 73H972" stroke="#243b3d" stroke-width="2"/><rect x="30" y="91" width="5" height="{len(lines)*36}" rx="2.5" fill="#69efb5"/>{body}</svg>'
+    return f'<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="{height}" viewBox="0 0 1000 {height}" role="img"><title>{escape(quote)}</title><!-- QUOTE:STATE {index} {date} --><rect x="1" y="1" width="998" height="{height-2}" rx="14" fill="#101820" stroke="#243b3d" stroke-width="2"/>{TERMINAL_BG}<rect x="28" y="24" width="5" height="34" rx="2.5" fill="#69efb5"/><text x="48" y="50" font-family="DejaVu Sans, Arial, sans-serif" font-size="23" font-weight="700" fill="#69efb5">06</text><text x="102" y="51" font-family="DejaVu Sans, Arial, sans-serif" font-size="29" font-weight="700" fill="#69efb5">Random Dev Quote</text><path d="M28 73H972" stroke="#243b3d" stroke-width="2"/><rect x="30" y="91" width="5" height="{len(lines)*36}" rx="2.5" fill="#69efb5"/>{body}</svg>'
 
 if __name__ == '__main__':
     today = sys.argv[1] if len(sys.argv) > 1 else datetime.now(timezone.utc).date().isoformat()
