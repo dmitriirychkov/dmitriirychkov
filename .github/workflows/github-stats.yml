@@ -1,0 +1,29 @@
+name: Update GitHub Stats
+on:
+  schedule:
+    - cron: '43 4 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: profile-panels
+  cancel-in-progress: false
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch contribution calendar and render SVG
+        env:
+          GH_TOKEN: ${{ secrets.PROFILE_STATS_TOKEN || github.token }}
+        run: python3 scripts/update_stats.py
+      - name: Commit updated panel
+        run: |
+          if git diff --quiet -- panels/stats.svg; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add panels/stats.svg
+          git commit -m 'chore: update GitHub contribution stats'
+          git pull --rebase
+          git push
